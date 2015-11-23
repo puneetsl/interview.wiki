@@ -1,4 +1,31 @@
-## Interview Questions##
+<!-- TOC depth:6 withLinks:1 updateOnSave:1 orderedList:0 -->
+
+	- [Interview Questions##](#interview-questions)
+		- [Facebook Page###](#facebook-page)
+		- [Private Tutoring###](#private-tutoring)
+		- [Contribution to this repository###](#contribution-to-this-repository)
+		- [Video Link###](#video-link)
+		- [Simple Paxos implementation###](#simple-paxos-implementation)
+		- [Arrays###](#arrays)
+		- [Binary Search###](#binary-search)
+		- [Bits###](#bits)
+		- [Dynamic Programming###](#dynamic-programming)
+		- [Graph###](#graph)
+		- [LinkList###](#linklist)
+		- [Multi Array###](#multi-array)
+		- [Numbers###](#numbers)
+		- [Tree###](#tree)
+		- [String###](#string)
+		- [Recursion###](#recursion)
+		- [Suffix/Prefix Tree###](#suffixprefix-tree)
+		- [Sorting###](#sorting)
+		- [Multithreading###](#multithreading)
+		- [Regex###](#regex)
+		- [Randomization###](#randomization)
+		- [Stack Queues###](#stack-queues)
+		- [Geometry###](#geometry)
+		- [Misc###](#misc)
+<!-- /TOC -->## Interview Questions##
 
 ###Facebook Page###
 Like my Facebook page for updates on new video. https://www.facebook.com/tusharroy25 
